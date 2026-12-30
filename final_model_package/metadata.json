@@ -1,0 +1,12 @@
+{
+    "selected_model_type": "logistic_regression",
+    "selected_model_name": "TF-IDF + Logistic Regression",
+    "max_length": 40,
+    "teams": {
+        "Technical": "IT Support",
+        "Attendance": "Attendance Coordinator",
+        "Assessment": "Assessment Team",
+        "Schedule": "Academic Coordinator"
+    },
+    "manual_review_threshold": 0.6
+}

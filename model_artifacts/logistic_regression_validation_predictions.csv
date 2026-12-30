@@ -1,0 +1,33 @@
+Message,Actual Category,Predicted Category
+There is no storage left on my lab desktop,Technical,Technical
+The attendance register shows absence on a day with no class,Attendance,Attendance
+The lab machine shows a disk space error,Technical,Technical
+What day is the next unit scheduled to start,Schedule,Schedule
+Please confirm the due date of the practical task,Assessment,Assessment
+I joined the online session but my presence is missing,Attendance,Technical
+The LMS home screen does not respond,Technical,Technical
+Please verify my presence in the virtual class,Attendance,Schedule
+Please confirm the end time of the class,Schedule,Schedule
+The system reports insufficient storage space,Technical,Technical
+Can I submit a revised solution for reassessment,Assessment,Assessment
+What is the duration of the scheduled workshop,Schedule,Schedule
+When is the last date to submit the coding exercise,Assessment,Assessment
+Please review the attendance entry for the cancelled class,Attendance,Attendance
+I was marked absent for a cancelled session,Attendance,Attendance
+May I redo my practical work to improve my marks,Assessment,Assessment
+I cannot save the notebook because the disk is full,Technical,Technical
+The online class attendance was not recorded for me,Attendance,Attendance
+I was in the meeting but the attendance sheet shows absent,Attendance,Attendance
+I want to know the planned start date of the next module,Schedule,Schedule
+I want to improve my previous assignment score,Assessment,Assessment
+The student portal dashboard will not load,Technical,Technical
+My learning dashboard keeps showing a loading spinner,Technical,Technical
+I need the deadline for the pending assignment,Assessment,Assessment
+Please confirm the starting date of the new topic,Schedule,Schedule
+When will the next module begin,Schedule,Schedule
+How long is today's training session,Schedule,Schedule
+The portal page freezes when I open my dashboard,Technical,Technical
+An absence was recorded even though the session did not happen,Attendance,Attendance
+I need to know when the session will finish,Schedule,Schedule
+Please tell me whether corrections are accepted after grading,Assessment,Assessment
+What is the submission deadline for this assessment,Assessment,Assessment

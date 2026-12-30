@@ -1,0 +1,3 @@
+Model,Test Accuracy,Test Macro F1
+TF-IDF + Logistic Regression,0.9583333333333334,0.9582608695652174
+Embedding + LSTM (32 units),0.5208333333333334,0.4644183773216032

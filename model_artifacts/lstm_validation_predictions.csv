@@ -1,0 +1,33 @@
+Message,Actual Category,Predicted Category,Highest Model Probability
+There is no storage left on my lab desktop,Technical,Technical,0.25125742
+The attendance register shows absence on a day with no class,Attendance,Technical,0.2507624
+The lab machine shows a disk space error,Technical,Technical,0.2512764
+What day is the next unit scheduled to start,Schedule,Assessment,0.25096935
+Please confirm the due date of the practical task,Assessment,Assessment,0.25156376
+I joined the online session but my presence is missing,Attendance,Technical,0.2511782
+The LMS home screen does not respond,Technical,Technical,0.25101182
+Please verify my presence in the virtual class,Attendance,Assessment,0.25054747
+Please confirm the end time of the class,Schedule,Assessment,0.25168157
+The system reports insufficient storage space,Technical,Technical,0.25081992
+Can I submit a revised solution for reassessment,Assessment,Attendance,0.25075752
+What is the duration of the scheduled workshop,Schedule,Assessment,0.25112897
+When is the last date to submit the coding exercise,Assessment,Assessment,0.25141817
+Please review the attendance entry for the cancelled class,Attendance,Assessment,0.25082162
+I was marked absent for a cancelled session,Attendance,Attendance,0.25093955
+May I redo my practical work to improve my marks,Assessment,Technical,0.250617
+I cannot save the notebook because the disk is full,Technical,Technical,0.2505536
+The online class attendance was not recorded for me,Attendance,Attendance,0.25133082
+I was in the meeting but the attendance sheet shows absent,Attendance,Attendance,0.25146863
+I want to know the planned start date of the next module,Schedule,Assessment,0.25215545
+I want to improve my previous assignment score,Assessment,Assessment,0.25036526
+The student portal dashboard will not load,Technical,Technical,0.25101727
+My learning dashboard keeps showing a loading spinner,Technical,Technical,0.25113225
+I need the deadline for the pending assignment,Assessment,Assessment,0.25122058
+Please confirm the starting date of the new topic,Schedule,Assessment,0.2512025
+When will the next module begin,Schedule,Technical,0.2505849
+How long is today's training session,Schedule,Technical,0.25058338
+The portal page freezes when I open my dashboard,Technical,Technical,0.25129658
+An absence was recorded even though the session did not happen,Attendance,Technical,0.250756
+I need to know when the session will finish,Schedule,Assessment,0.25058013
+Please tell me whether corrections are accepted after grading,Assessment,Technical,0.2505186
+What is the submission deadline for this assessment,Assessment,Assessment,0.25082538

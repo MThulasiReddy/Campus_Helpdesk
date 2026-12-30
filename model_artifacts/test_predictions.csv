@@ -1,0 +1,49 @@
+Message,Actual Category,Logistic Regression Prediction,LSTM Prediction,Selected Model Prediction
+Please share my session-wise attendance report,Attendance,Attendance,Attendance,Attendance
+Can you confirm the correct timing for our batch,Schedule,Schedule,Assessment,Schedule
+I want to download the record of classes I attended,Attendance,Attendance,Technical,Attendance
+I could not finish the practical assessment within the allotted time,Assessment,Assessment,Assessment,Assessment
+The timetable shows two different timings for the same class,Schedule,Schedule,Assessment,Schedule
+I could not reach training on time because of a college class,Attendance,Schedule,Assessment,Schedule
+Please confirm the time slot for the project demonstration,Schedule,Schedule,Assessment,Schedule
+I want to verify the date of the upcoming workshop,Schedule,Schedule,Assessment,Schedule
+My leave approval has not been updated yet,Attendance,Attendance,Technical,Attendance
+The installed Python environment is not detected,Technical,Technical,Technical,Technical
+I need a copy of my attendance record,Attendance,Attendance,Attendance,Attendance
+Please let me know the status of my permission to be absent,Attendance,Attendance,Attendance,Attendance
+Could the quiz question be checked for an error,Assessment,Assessment,Technical,Assessment
+What is the timing of my team's demonstration,Schedule,Schedule,Technical,Schedule
+The password reset link does not open,Technical,Technical,Technical,Technical
+Please clarify which session time is correct,Schedule,Schedule,Technical,Schedule
+I need clarification about an ambiguous question in the test,Assessment,Assessment,Assessment,Assessment
+Can you confirm whether my leave application was approved,Attendance,Attendance,Attendance,Attendance
+I received feedback but my practical score is not recorded,Assessment,Assessment,Technical,Assessment
+The assessment question appears to have two correct answers,Assessment,Assessment,Assessment,Assessment
+Has the weekend training been postponed,Schedule,Schedule,Assessment,Schedule
+The reset password email link is not working,Technical,Technical,Technical,Technical
+My project score is missing from the grade report,Assessment,Assessment,Assessment,Assessment
+Will our presentation be held in the morning or afternoon,Schedule,Schedule,Assessment,Schedule
+My editor reports that the Python environment is unavailable,Technical,Technical,Technical,Technical
+The grade sheet does not include my assignment marks,Assessment,Assessment,Technical,Assessment
+My previous lecture caused me to miss the attendance check,Attendance,Attendance,Attendance,Attendance
+Can I get additional time for the coding test,Assessment,Assessment,Assessment,Assessment
+I need to plan around the scheduled demo slot,Schedule,Schedule,Assessment,Schedule
+Jupyter cannot find my Python interpreter,Technical,Technical,Technical,Technical
+I was late because my college lecture ended after training started,Attendance,Attendance,Technical,Attendance
+The meeting software stops working at startup,Technical,Technical,Technical,Technical
+Please update the result for my evaluated project,Assessment,Assessment,Assessment,Assessment
+I cannot reset my portal password because the link fails,Technical,Technical,Technical,Technical
+Please consider my late arrival due to an academic class,Attendance,Attendance,Attendance,Attendance
+I received conflicting information about the training time,Schedule,Schedule,Assessment,Schedule
+Please explain whether extra time is permitted for an assessment,Assessment,Assessment,Technical,Assessment
+Can I get a summary of my attendance for the semester,Attendance,Attendance,Attendance,Attendance
+The meeting app crashes when I join the live class,Technical,Technical,Assessment,Technical
+I need guidance on completing an unfinished test,Assessment,Technical,Technical,Technical
+The LMS password recovery page shows an error,Technical,Technical,Technical,Technical
+Please confirm whether Saturday's session is scheduled,Schedule,Schedule,Assessment,Schedule
+I receive an application error while entering the video call,Technical,Technical,Technical,Technical
+The notebook cannot connect to the configured interpreter,Technical,Technical,Assessment,Technical
+I have already emailed my leave request but it is pending,Attendance,Attendance,Attendance,Attendance
+Is the weekend workshop still happening as planned,Schedule,Schedule,Technical,Schedule
+Please review the wording of the quiz question,Assessment,Assessment,Assessment,Assessment
+My online classroom application closes suddenly,Technical,Technical,Technical,Technical

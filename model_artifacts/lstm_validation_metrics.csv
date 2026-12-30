@@ -1,0 +1,2 @@
+Model,Validation Accuracy,Validation Macro F1
+Embedding + LSTM (32 units),0.5,0.41796066252587993

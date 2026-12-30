@@ -1,0 +1,2 @@
+Model,Validation Accuracy,Validation Macro F1
+TF-IDF + Logistic Regression,0.9375,0.9348739495798319
